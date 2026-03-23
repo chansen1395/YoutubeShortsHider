@@ -1,0 +1,89 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', system-ui, sans-serif;
+  width: 220px;
+  background: #1a1a1a;
+  color: #e8e8e8;
+}
+
+.container {
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+h1 {
+  font-size: 16px;
+  font-weight: 700;
+  color: #ff4444;
+}
+
+.subtitle {
+  font-size: 12px;
+  color: #999;
+}
+
+/* Toggle row */
+.toggle-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  cursor: pointer;
+  user-select: none;
+  padding: 8px 0;
+}
+
+.toggle-label {
+  font-size: 13px;
+}
+
+/* Custom checkbox slider */
+.toggle-row input[type="checkbox"] {
+  display: none;
+}
+
+.slider {
+  position: relative;
+  width: 40px;
+  height: 22px;
+  background: #555;
+  border-radius: 11px;
+  transition: background 0.2s;
+}
+
+.slider::after {
+  content: '';
+  position: absolute;
+  top: 3px;
+  left: 3px;
+  width: 16px;
+  height: 16px;
+  background: #fff;
+  border-radius: 50%;
+  transition: transform 0.2s;
+}
+
+.toggle-row input[type="checkbox"]:checked + .slider {
+  background: #ff4444;
+}
+
+.toggle-row input[type="checkbox"]:checked + .slider::after {
+  transform: translateX(18px);
+}
+
+/* Status text */
+.status {
+  font-size: 11px;
+  color: #888;
+  min-height: 14px;
+}
+
+.status.warn {
+  color: #ffaa00;
+}
