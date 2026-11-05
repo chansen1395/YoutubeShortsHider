@@ -23,7 +23,7 @@ A lightweight Chrome extension that hides YouTube Shorts from your browsing expe
 1. Clone or download this folder.
 2. Open Chrome → `chrome://extensions/`.
 3. Enable **Developer mode** (top-right toggle).
-4. Click **Load unpacked** and select the `NoShorts` folder.
+4. Click **Load unpacked** and select the cloned folder (the one with `manifest.json`).
 5. The red circle icon should appear in your toolbar.
 
 ## Usage
@@ -59,7 +59,7 @@ When enabled, the extension logs to the console with a `[NoShorts]` prefix:
 ## File Structure
 
 ```
-NoShorts/
+.
 ├── manifest.json          # MV3 extension manifest
 ├── src/
 │   ├── content.js         # Main filtering engine
@@ -82,3 +82,9 @@ NoShorts/
 2. Add selectors/heuristics in `src/selectors.js`.
 3. Add a filter function in `src/content.js` and call it from `runFilters()`.
 4. Update this README.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
+
+Not affiliated with or endorsed by YouTube or Google.
